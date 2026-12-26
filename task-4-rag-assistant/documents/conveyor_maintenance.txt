@@ -1,0 +1,4 @@
+Conveyor belt preventive maintenance.
+Daily: walk the line, listen for unusual noise and check that the belt runs centred.
+Weekly: inspect belt tension and roller alignment. Clean material build-up from pulleys.
+Monthly: lubricate bearings and check the gearbox oil level.

@@ -1,0 +1,3 @@
+model,accuracy,precision,recall,f1,roc_auc,train_f1,cv_f1
+Logistic Regression,0.858,0.179,0.882,0.298,0.939,0.276,0.271
+Random Forest,0.979,0.635,0.897,0.744,0.984,0.843,0.748

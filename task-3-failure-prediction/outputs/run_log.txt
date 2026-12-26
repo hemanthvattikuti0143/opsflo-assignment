@@ -1,0 +1,24 @@
+shape (10000, 14) | missing 0 | duplicates 0 | failure rate 0.0339
+
+Logistic Regression top features:
+num__Torque [Nm]               7.901
+num__power_w                  -4.223
+num__Rotational speed [rpm]    2.474
+num__Tool wear [min]           2.342
+num__wear_torque              -1.290
+
+Random Forest top features:
+num__Rotational speed [rpm]    0.218
+num__power_w                   0.193
+num__Torque [Nm]               0.175
+num__Tool wear [min]           0.146
+num__wear_torque               0.113
+
+model      Logistic Regression  Random Forest
+accuracy                 0.858          0.979
+precision                0.179          0.635
+recall                   0.882          0.897
+f1                       0.298          0.744
+roc_auc                  0.939          0.984
+train_f1                 0.276          0.843
+cv_f1                    0.271          0.748

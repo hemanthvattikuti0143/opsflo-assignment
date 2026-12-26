@@ -1,0 +1,4 @@
+Safety before repairs.
+Stop the equipment and isolate it from all power sources. Apply lockout and tagout.
+Verify zero energy before touching moving or electrical parts.
+Wear gloves, safety shoes and eye protection. Do not remove guards while the machine runs.

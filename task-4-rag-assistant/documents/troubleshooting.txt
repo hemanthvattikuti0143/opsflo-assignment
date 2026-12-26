@@ -1,0 +1,8 @@
+Conveyor vibration: stop the belt, then check for worn roller bearings, misaligned rollers,
+material stuck to pulleys and incorrect belt tension.
+
+Motor overheating: check for blocked cooling vents, overload, low supply voltage and bearing
+friction. A burning smell means stop the motor at once and call an electrician.
+
+Temperature sensor shows no reading: check the cable and connector, then the power supply,
+then replace the sensor.
